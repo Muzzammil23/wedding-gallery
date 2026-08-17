@@ -1,13 +1,5 @@
 ﻿[
     {
-        "src":  "photos/image-1.jpg",
-        "title":  "image 1"
-    },
-    {
-        "src":  "photos/image-10.jpg",
-        "title":  "image 10"
-    },
-    {
         "src":  "photos/image-100.jpg",
         "title":  "image 100"
     },
@@ -46,10 +38,6 @@
     {
         "src":  "photos/image-109.jpg",
         "title":  "image 109"
-    },
-    {
-        "src":  "photos/image-11.jpg",
-        "title":  "image 11"
     },
     {
         "src":  "photos/image-110.jpg",
@@ -622,10 +610,6 @@
     {
         "src":  "photos/image-239.jpg",
         "title":  "image 239"
-    },
-    {
-        "src":  "photos/image-24.jpg",
-        "title":  "image 24"
     },
     {
         "src":  "photos/image-240.jpg",
@@ -1286,10 +1270,6 @@
     {
         "src":  "photos/image-49.jpg",
         "title":  "image 49"
-    },
-    {
-        "src":  "photos/image-5.jpg",
-        "title":  "image 5"
     },
     {
         "src":  "photos/image-50.jpg",
