@@ -1,8 +1,8 @@
 from pathlib import Path
 from PIL import Image, ImageOps
 
-SOURCE = Path("photos")
-OUTPUT = Path("photos-optimized")
+SOURCE = Path("../wedding-photos-originals")
+OUTPUT = Path("photos")
 
 MAX_SIZE = 2200
 JPEG_QUALITY = 82
